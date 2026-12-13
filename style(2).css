@@ -1,0 +1,76 @@
+/* Styles partagés par toutes les pages — modifier ici change le look partout */
+:root {
+  --fond: #faf7f2;
+  --texte: #2f2f2f;
+  --doux: #8a7f72;
+  --accent: #7a8b6f;
+  --ligne: #e4ddd2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 12vh 1.5rem 6rem;
+}
+
+header { text-align: center; margin-bottom: 4rem; }
+
+header h1 {
+  font-weight: normal;
+  font-size: clamp(2.2rem, 7vw, 3.2rem);
+  margin: 0 0 .25rem;
+  letter-spacing: .02em;
+}
+
+header .date {
+  color: var(--doux);
+  font-size: 1.1rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+section {
+  border-top: 1px solid var(--ligne);
+  padding: 2.5rem 0;
+}
+
+h2 {
+  font-weight: normal;
+  font-size: .95rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 1.25rem;
+}
+
+h3 { font-weight: normal; font-size: 1.25rem; margin: 1.5rem 0 .25rem; }
+h3:first-of-type { margin-top: 0; }
+
+.lieu { color: var(--doux); font-style: italic; margin: 0 0 .75rem; }
+
+ul.programme { list-style: none; padding: 0; margin: 0; }
+ul.programme li { display: flex; gap: 1.25rem; padding: .3rem 0; }
+ul.programme .heure { min-width: 3.5rem; color: var(--doux); font-variant-numeric: tabular-nums; }
+
+a { color: var(--accent); }
+
+.formulaire iframe { width: 100%; min-height: 900px; border: 0; }
+
+.a-remplir {
+  border: 2px dashed var(--ligne);
+  padding: 2rem;
+  text-align: center;
+  color: var(--doux);
+}
+
+footer { text-align: center; color: var(--doux); font-size: .9rem; margin-top: 3rem; }
